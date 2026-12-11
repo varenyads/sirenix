@@ -1,4 +1,4 @@
-import { Corners, Reveal, Ruler, SectionHeading } from '../components/Primitives'
+import { Reveal, SectionHeading } from '../components/Primitives'
 
 type HidingPlace = {
   id: string
@@ -108,34 +108,6 @@ export function Problem() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.08} className="lg:col-span-4 lg:col-start-9">
-            <div className="tech-card min-h-[320px] p-5">
-              <Corners />
-              <div className="flex items-center justify-between gap-4">
-                <span className="micro text-muted">DATA SLOT / 001</span>
-                <span className="chip">Unverified</span>
-              </div>
-              <div className="relative mt-5 flex min-h-[210px] flex-col justify-between border border-dashed border-white/[0.12] p-5">
-                <span className="absolute left-1/2 top-1/2 h-8 w-8 -translate-x-1/2 -translate-y-1/2 opacity-30" aria-hidden="true">
-                  <svg viewBox="0 0 32 32" fill="none">
-                    <path d="M16 2v28M2 16h28" stroke="currentColor" strokeWidth="0.7" />
-                    <circle cx="16" cy="16" r="7" stroke="currentColor" strokeWidth="0.7" />
-                  </svg>
-                </span>
-                <div>
-                  <span className="micro-sm text-faint">PLACEHOLDER / NOT A STATISTIC</span>
-                  <p className="mono mt-3 max-w-[24ch] text-[13px] leading-relaxed text-ink">
-                    [Add verified NCRB / news data]
-                  </p>
-                </div>
-                <p className="pretty relative z-10 mt-8 text-xs leading-relaxed text-faint">
-                  No incidence figure is asserted here. This slot is reserved for a verified source with
-                  date, geography and sample size.
-                </p>
-              </div>
-              <Ruler className="mt-4" />
-            </div>
-          </Reveal>
         </div>
 
         <Reveal delay={0.1}>
